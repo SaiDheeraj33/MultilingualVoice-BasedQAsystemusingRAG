@@ -1,0 +1,39 @@
+fastapi==0.103.2
+langchain==0.0.311
+multion==0.2.2
+openai==0.27.10
+Pillow==10.0.1
+pydantic==2.4.2
+python-dotenv==1.0.0
+torch==1.13.1
+transformers==4.33.3
+sentencepiece==0.1.99
+accelerate==0.23.0
+bitsandbytes==0.41.1
+pydantic-settings==2.0.3
+python-multipart==0.0.6
+
+
+# Updated on 2025-01-20 19:44:01
+
+# Updated on 2025-01-28 13:09:36
+
+# Updated on 2025-02-07 12:51:16
+
+# Updated on 2025-02-09 21:21:58
+
+# Updated on 2025-02-20 19:50:02
+
+# Updated on 2025-02-28 14:04:03
+
+# Updated on 2025-03-02 17:09:41
+
+# Updated on 2025-03-03 12:51:38
+
+# Updated on 2025-03-23 14:19:44
+
+# Updated on 2025-04-02 12:02:38
+
+# Updated on 2025-04-23 14:34:46
+
+# Updated on 2025-04-28 15:11:49

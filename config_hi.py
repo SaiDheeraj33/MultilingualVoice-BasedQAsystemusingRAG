@@ -1,0 +1,33 @@
+# config_hi.py
+config = {
+    "audio_settings": {
+        "sample_rate": 16000,
+        "duration": 5,
+        "language_input": "hindi",
+        "output_path": "Hindi_railway_duronto_recording_audio.flac"
+    },
+    "llm_settings": {
+        "model_id": "meta-llama/Llama-2-7b-chat-hf"
+    },
+    "translation_settings": {
+        "output_file_path": "final_hackout_iiita_output.mp3",
+        "target_language_code": "hi_IN"
+    }
+}
+
+
+# Updated on 2025-01-21 16:20:15
+
+# Updated on 2025-02-19 15:06:30
+
+# Updated on 2025-03-04 18:37:36
+
+# Updated on 2025-03-05 09:05:00
+
+# Updated on 2025-03-29 12:36:25
+
+# Updated on 2025-04-12 12:29:30
+
+# Updated on 2025-04-25 20:54:47
+
+# Updated on 2025-04-28 12:07:04

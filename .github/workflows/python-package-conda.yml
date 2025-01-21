@@ -1,0 +1,66 @@
+name: Python Package using Conda
+
+on: [push]
+
+jobs:
+  build-linux:
+    runs-on: ubuntu-latest
+    strategy:
+      max-parallel: 5
+
+    steps:
+    - uses: actions/checkout@v3
+    - name: Set up Python 3.10
+      uses: actions/setup-python@v3
+      with:
+        python-version: '3.10'
+    - name: Add conda to system path
+      run: |
+        # $CONDA is an environment variable pointing to the root of the miniconda directory
+        echo $CONDA/bin >> $GITHUB_PATH
+    - name: Install dependencies
+      run: |
+        conda env update --file environment.yml --name base
+    - name: Lint with flake8
+      run: |
+        conda install flake8
+        # stop the build if there are Python syntax errors or undefined names
+        flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
+        # exit-zero treats all errors as warnings. The GitHub editor is 127 chars wide
+        flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+    - name: Test with pytest
+      run: |
+        conda install pytest
+        pytest
+
+# Updated on 2025-01-18 19:36:04
+
+# Updated on 2025-02-01 21:58:34
+
+# Updated on 2025-02-07 09:23:34
+
+# Updated on 2025-02-09 14:43:33
+
+# Updated on 2025-02-22 11:15:49
+
+# Updated on 2025-02-22 14:09:34
+
+# Updated on 2025-03-05 21:27:27
+
+# Updated on 2025-03-15 10:04:57
+
+# Updated on 2025-03-18 11:19:03
+
+# Updated on 2025-03-18 22:54:51
+
+# Updated on 2025-03-29 10:45:50
+
+# Updated on 2025-04-02 16:01:55
+
+# Updated on 2025-04-06 21:31:16
+
+# Updated on 2025-04-10 15:38:37
+
+# Updated on 2025-04-13 19:23:44
+
+# Updated on 2025-04-25 15:05:08
